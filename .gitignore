@@ -1,0 +1,59 @@
+# === MkDocs build artifacts ===
+site/
+*.log
+*.bak
+*.tmp
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg
+*.egg-info/
+.env
+venv/
+ENV/
+env/
+.venv/
+
+# === Obsidian ===
+.obsidian/
+.obsidian-workspace.json
+.obsidian-appearance.json
+.obsidian-snippets/
+.obsidian/plugins/
+.obsidian/themes/
+.obsidian/app.json
+.obsidian/config
+.obsidian/cache/
+
+# === OS / Editor files ===
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.swp
+*.swo
+*.tmp
+*.lock
+
+# === VSCode ===
+.vscode/
+.history/
+.idea/
+
+# === Backup / Archive files ===
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# === Logs ===
+logs/
+*.log
+*.out
+
+# === Custom project files ===
+# Например, если ты хранишь временные скрипты или архивы
+/temp/
+drafts/
+uploads/
