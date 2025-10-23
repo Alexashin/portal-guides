@@ -1,8 +1,8 @@
-site_name: Методички по VR-шлемам
-site_description: Рабочие инструкции по перепрошивке и настройке VR-шлемов
-site_author: Дмитрий Мизерий
+site_name: Методички тех. отдела
+site_description: Рабочие инструкции для технического отдела
+site_author: Алексашин Артем
 site_url: ""
-repo_url: ""
+repo_url: "https://github.com/Alexashin/portal-guides"
 theme:
   name: material
   language: ru
@@ -20,15 +20,15 @@ theme:
       accent: indigo
 nav:
   - Главная: index.md
-  - Прошивка:
+  - Шлемы:
       - Обзор: flashing/index.md
-      - Подготовка: flashing/01-podgotovka.md
-      - Перепрошивка: flashing/02-proshivka.md
-      - Проверка: flashing/03-proverka.md
+      - Необходимый софт: flashing/00-needed-soft.md
+      - Прошивка: flashing/01-factory-reset.md
+      - Установка приложений: flashing/02-setup-applications.md
+      - Мануал: flashing/03-user-manual.md
   - Ошибки и восстановление:
       - Обзор: troubleshooting/index.md
       - Частые ошибки: troubleshooting/errors.md
-      - Восстановление: troubleshooting/recovery.md
 markdown_extensions:
   - admonition
   - footnotes
@@ -45,5 +45,5 @@ plugins:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/
+      link: https://github.com/Alexashin
   generator: false
